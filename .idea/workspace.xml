@@ -1,77 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="f7b99457-719f-446b-8652-259d199a9957" name="Default Changelist" comment="">
+    <list default="true" id="7de93c9c-8c4c-4613-8103-66c8b5ec52ae" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/practica-server/web/WEB-INF/web.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/practica_fete.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/practica_fete.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practica-server/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practica-server/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practica-server/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/mvnw" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practica-server/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practica-server/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practica-server/src/main/java/ro/project/practica/PracticaApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/src/main/java/ro/project/practica/PracticaApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practica-server/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practica-server/src/test/java/ro/project/practica/PracticaApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/src/test/java/ro/project/practica/PracticaApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webapp" beforeDir="false" afterPath="$PROJECT_DIR$/webapp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webapp/webapp.iml" beforeDir="false" afterPath="$PROJECT_DIR$/webapp/webapp.iml" afterDir="false" />
     </list>
-    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="DatabaseView">
-    <option name="SHOW_INTERMEDIATE" value="true" />
-    <option name="GROUP_DATA_SOURCES" value="true" />
-    <option name="GROUP_SCHEMA" value="true" />
-    <option name="GROUP_CONTENTS" value="false" />
-    <option name="SORT_POSITIONED" value="false" />
-    <option name="SHOW_EMPTY_GROUPS" value="false" />
-    <option name="AUTO_SCROLL_FROM_SOURCE" value="false" />
-    <option name="HIDDEN_KINDS">
-      <set />
-    </option>
-    <expand />
-    <select />
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$/demo">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand />
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$/webapp" value="OM-PRAC-2-Test-2" />
+        <entry key="$PROJECT_DIR$" value="OM-PRAC-2-Test-2" />
       </map>
     </option>
-    <option name="RECENT_COMMON_BRANCH" value="master" />
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/webapp" />
-    <option name="ROOT_SYNC" value="SYNC" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
-  <component name="MavenImportPreferences">
-    <option name="importingSettings">
-      <MavenImportingSettings>
-        <option name="jdkForImporter" value="1.8" />
-      </MavenImportingSettings>
-    </option>
+  <component name="ProjectId" id="2RkTv8CFLaGwDd4KnPgV3X3u54Q" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
   </component>
-  <component name="ProjectId" id="2RhLbwDVuREsmNppTrD3NSLtRXw" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="PropertiesComponent">
-    <property name="ExpandSpringBootJavaOptionsPanel" value="true" />
-    <property name="RequestMappingsPanelOrder0" value="0" />
-    <property name="RequestMappingsPanelOrder1" value="1" />
-    <property name="RequestMappingsPanelWidth0" value="75" />
-    <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
     <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
-    <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
-    <property name="nodejs_interpreter_path" value="node" />
+    <property name="jdk.selected.JAVA_MODULE" value="1.8" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/webapp" />
     <property name="nodejs_package_manager_path" value="npm" />
     <property name="project.structure.last.edited" value="Modules" />
     <property name="project.structure.proportion" value="0.15" />
     <property name="project.structure.side.proportion" value="0.2" />
-    <property name="settings.editor.selected.configurable" value="project.propVCSSupport.Mappings" />
-    <property name="ts.external.directory.path" value="C:\Facultate\practica_fete\webapp\node_modules\typescript\lib" />
-  </component>
-  <component name="RecentsManager">
-    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
-      <recent name="ro.project.practica" />
-    </key>
-    <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Facultate\practica_fete" />
-      <recent name="C:\Facultate\practica_fete\webapp\src\app\exemplu" />
-      <recent name="C:\Facultate\practica_fete\webapp\src\app" />
-      <recent name="C:\Facultate\practica_fete\webapp\src" />
-      <recent name="C:\Facultate\practica_fete\webapp\src\assets" />
-    </key>
   </component>
   <component name="RunDashboard">
     <option name="ruleStates">
@@ -86,29 +78,17 @@
     </option>
   </component>
   <component name="RunManager" selected="Spring Boot.PracticaApplication">
-    <configuration name="Angular Application (webapp)" type="JavascriptDebugType" uri="http://localhost:4200">
+    <configuration name="Angular Application" type="JavascriptDebugType" uri="http://localhost:4200">
       <method v="2" />
     </configuration>
     <configuration name="PracticaApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
-      <module name="practica" />
+      <module name="practica-server" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="ro.project.practica.PracticaApplication" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
-      <option name="ALTERNATIVE_JRE_PATH" value="1.8" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Angular CLI Server (practica-ui)" type="js.build_tools.npm">
-      <package-json value="$PROJECT_DIR$/practica-ui/package.json" />
-      <command value="run" />
-      <scripts>
-        <script value="start" />
-      </scripts>
-      <node-interpreter value="project" />
-      <envs />
-      <method v="2" />
-    </configuration>
-    <configuration name="Angular CLI Server (webapp)" type="js.build_tools.npm">
+    <configuration name="Angular CLI Server" type="js.build_tools.npm">
       <package-json value="$PROJECT_DIR$/webapp/package.json" />
       <command value="run" />
       <scripts>
@@ -118,133 +98,28 @@
       <envs />
       <method v="2" />
     </configuration>
-    <list>
-      <item itemvalue="JavaScript Debug.Angular Application (webapp)" />
-      <item itemvalue="npm.Angular CLI Server (webapp)" />
-      <item itemvalue="npm.Angular CLI Server (practica-ui)" />
-      <item itemvalue="Spring Boot.PracticaApplication" />
-    </list>
   </component>
   <component name="SvnConfiguration">
     <configuration />
   </component>
   <component name="TaskManager">
-    <task active="true" id="Default" summary="Default task">
-      <changelist id="f7b99457-719f-446b-8652-259d199a9957" name="Default Changelist" comment="" />
-      <changelist id="" name="No_commit" comment="" />
-      <created>1687697440265</created>
-      <option name="number" value="Default" />
-      <option name="presentableId" value="Default" />
-      <updated>1687697440265</updated>
-      <workItem from="1687697441545" duration="1103000" />
-      <workItem from="1687698581643" duration="1051000" />
-      <workItem from="1687702272568" duration="88000" />
-      <workItem from="1687702385107" duration="253000" />
-      <workItem from="1687702682042" duration="41000" />
-      <workItem from="1687702849677" duration="9383000" />
-      <workItem from="1687757042180" duration="4055000" />
-      <workItem from="1687785006473" duration="127000" />
-      <workItem from="1687789671943" duration="1793000" />
-    </task>
-    <task id="LOCAL-00001" summary="Initial commit">
-      <created>1687757766706</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1687757766706</updated>
-    </task>
-    <task id="LOCAL-00002" summary="Initial commit v2">
-      <created>1687757804160</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1687757804160</updated>
-    </task>
-    <task id="LOCAL-00003" summary="OM-PRAC-primul task">
-      <created>1687760101670</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1687760101670</updated>
-    </task>
-    <task id="LOCAL-00004" summary="OM-PRAC-primul task">
-      <created>1687760119030</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1687760119030</updated>
-    </task>
-    <task id="LOCAL-00005" summary="OM-PRAC-al doilea hello">
-      <created>1687761462970</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1687761462970</updated>
-    </task>
-    <task id="LOCAL-00006" summary="OM-PRAC-3-Remove second hello">
-      <created>1687790236031</created>
-      <option name="number" value="00006" />
-      <option name="presentableId" value="LOCAL-00006" />
-      <option name="project" value="LOCAL" />
-      <updated>1687790236031</updated>
-    </task>
-    <task id="LOCAL-00007" summary="OM-PRAC-3-Remove first hello">
-      <created>1687790591622</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1687790591622</updated>
-    </task>
-    <task id="LOCAL-00008" summary="OM-PRAC-3-No comit, but commit">
-      <created>1687790723811</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1687790723811</updated>
-    </task>
-    <task id="LOCAL-00009" summary="OM-PRAC-3-hhh">
-      <created>1687791269640</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1687791269640</updated>
-    </task>
-    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="1" />
-    <option name="exactExcludedFiles">
-      <list>
-        <option value="$PROJECT_DIR$/webapp/node_modules/karma/config.tpl.js" />
-      </list>
-    </option>
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
       <map>
         <entry key="MAIN">
           <value>
-            <State>
-              <option name="COLUMN_ORDER" />
-            </State>
+            <State />
           </value>
         </entry>
       </map>
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <ignored-roots>
-      <path value="$PROJECT_DIR$/practica-ui" />
-    </ignored-roots>
-    <MESSAGE value="Initial commit" />
-    <MESSAGE value="Initial commit v2" />
-    <MESSAGE value="OM-PRAC-primul task" />
-    <MESSAGE value="OM-PRAC-al doilea hello" />
-    <MESSAGE value="OM-PRAC-3-Remove second hello" />
-    <MESSAGE value="OM-PRAC-3-Remove first hello" />
-    <MESSAGE value="OM-PRAC-3-No comit, but commit" />
-    <MESSAGE value="OM-PRAC-3-hhh" />
-    <option name="LAST_COMMIT_MESSAGE" value="OM-PRAC-3-hhh" />
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
   </component>
 </project>
