@@ -2,6 +2,11 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="f7b99457-719f-446b-8652-259d199a9957" name="Default Changelist" comment="" />
+    <list id="3b9ebc74-dd21-4855-afd7-e0438c4ad3d9" name="No_commit" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webapp" beforeDir="false" afterPath="$PROJECT_DIR$/webapp" afterDir="false" />
+    </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,7 +28,14 @@
     <select />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/webapp" value="OM-PRAC-2-Test-2" />
+      </map>
+    </option>
+    <option name="RECENT_COMMON_BRANCH" value="master" />
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/webapp" />
+    <option name="ROOT_SYNC" value="SYNC" />
   </component>
   <component name="MavenImportPreferences">
     <option name="importingSettings">
@@ -40,6 +52,7 @@
     <property name="RequestMappingsPanelOrder1" value="1" />
     <property name="RequestMappingsPanelWidth0" value="75" />
     <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
     <property name="last_opened_file_path" value="$PROJECT_DIR$/webapp/src/app/exemplu" />
@@ -121,6 +134,7 @@
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="f7b99457-719f-446b-8652-259d199a9957" name="Default Changelist" comment="" />
+      <changelist id="3b9ebc74-dd21-4855-afd7-e0438c4ad3d9" name="No_commit" comment="" />
       <created>1687697440265</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
@@ -131,7 +145,9 @@
       <workItem from="1687702385107" duration="253000" />
       <workItem from="1687702682042" duration="41000" />
       <workItem from="1687702849677" duration="9383000" />
-      <workItem from="1687757042180" duration="1603000" />
+      <workItem from="1687757042180" duration="4055000" />
+      <workItem from="1687785006473" duration="127000" />
+      <workItem from="1687789671943" duration="1025000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <created>1687757766706</created>
@@ -147,7 +163,42 @@
       <option name="project" value="LOCAL" />
       <updated>1687757804160</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="OM-PRAC-primul task">
+      <created>1687760101670</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1687760101670</updated>
+    </task>
+    <task id="LOCAL-00004" summary="OM-PRAC-primul task">
+      <created>1687760119030</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1687760119030</updated>
+    </task>
+    <task id="LOCAL-00005" summary="OM-PRAC-al doilea hello">
+      <created>1687761462970</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1687761462970</updated>
+    </task>
+    <task id="LOCAL-00006" summary="OM-PRAC-3-Remove second hello">
+      <created>1687790236031</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1687790236031</updated>
+    </task>
+    <task id="LOCAL-00007" summary="OM-PRAC-3-Remove first hello">
+      <created>1687790591622</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1687790591622</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -177,6 +228,10 @@
     </ignored-roots>
     <MESSAGE value="Initial commit" />
     <MESSAGE value="Initial commit v2" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial commit v2" />
+    <MESSAGE value="OM-PRAC-primul task" />
+    <MESSAGE value="OM-PRAC-al doilea hello" />
+    <MESSAGE value="OM-PRAC-3-Remove second hello" />
+    <MESSAGE value="OM-PRAC-3-Remove first hello" />
+    <option name="LAST_COMMIT_MESSAGE" value="OM-PRAC-3-Remove first hello" />
   </component>
 </project>
