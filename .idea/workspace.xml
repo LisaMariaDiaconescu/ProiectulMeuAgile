@@ -31,7 +31,7 @@
       </map>
     </option>
     <option name="RECENT_COMMON_BRANCH" value="master" />
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/webapp" />
     <option name="ROOT_SYNC" value="SYNC" />
   </component>
   <component name="MavenImportPreferences">
@@ -66,11 +66,11 @@
       <recent name="ro.project.practica" />
     </key>
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Facultate\practica_fete" />
       <recent name="C:\Facultate\practica_fete\webapp\src\app\exemplu" />
       <recent name="C:\Facultate\practica_fete\webapp\src\app" />
       <recent name="C:\Facultate\practica_fete\webapp\src" />
       <recent name="C:\Facultate\practica_fete\webapp\src\assets" />
-      <recent name="C:\Facultate\practica_fete\webapp\src\app\services" />
     </key>
   </component>
   <component name="RunDashboard">
@@ -144,7 +144,7 @@
       <workItem from="1687702849677" duration="9383000" />
       <workItem from="1687757042180" duration="4055000" />
       <workItem from="1687785006473" duration="127000" />
-      <workItem from="1687789671943" duration="1552000" />
+      <workItem from="1687789671943" duration="1793000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <created>1687757766706</created>
@@ -202,7 +202,14 @@
       <option name="project" value="LOCAL" />
       <updated>1687790723811</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="OM-PRAC-3-hhh">
+      <created>1687791269640</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1687791269640</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -237,6 +244,7 @@
     <MESSAGE value="OM-PRAC-3-Remove second hello" />
     <MESSAGE value="OM-PRAC-3-Remove first hello" />
     <MESSAGE value="OM-PRAC-3-No comit, but commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="OM-PRAC-3-No comit, but commit" />
+    <MESSAGE value="OM-PRAC-3-hhh" />
+    <option name="LAST_COMMIT_MESSAGE" value="OM-PRAC-3-hhh" />
   </component>
 </project>
