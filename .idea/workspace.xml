@@ -1,25 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="7de93c9c-8c4c-4613-8103-66c8b5ec52ae" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/practica-server/web/WEB-INF/web.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/practica_fete.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/practica_fete.iml" afterDir="false" />
+    <list default="true" id="7de93c9c-8c4c-4613-8103-66c8b5ec52ae" name="Default Changelist" comment="master initial">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/practica-server/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/practica-server/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/practica-server/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/mvnw" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/practica-server/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/mvnw.cmd" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/practica-server/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/practica-server/src/main/java/ro/project/practica/PracticaApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/src/main/java/ro/project/practica/PracticaApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/practica-server/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/practica-server/src/test/java/ro/project/practica/PracticaApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/practica-server/src/test/java/ro/project/practica/PracticaApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/webapp" beforeDir="false" afterPath="$PROJECT_DIR$/webapp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/webapp/webapp.iml" beforeDir="false" afterPath="$PROJECT_DIR$/webapp/webapp.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webapp/src/app/exemplu/exemplu.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/webapp/src/app/exemplu/exemplu.component.html" afterDir="false" />
     </list>
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -46,6 +32,7 @@
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
         <entry key="$PROJECT_DIR$" value="OM-PRAC-2-Test-2" />
+        <entry key="$PROJECT_DIR$/webapp" value="master" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/webapp" />
@@ -57,7 +44,13 @@
   </component>
   <component name="PropertiesComponent">
     <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
+    <property name="RequestMappingsPanelOrder0" value="0" />
+    <property name="RequestMappingsPanelOrder1" value="1" />
+    <property name="RequestMappingsPanelWidth0" value="75" />
+    <property name="RequestMappingsPanelWidth1" value="75" />
     <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
     <property name="jdk.selected.JAVA_MODULE" value="1.8" />
     <property name="last_opened_file_path" value="$PROJECT_DIR$/webapp" />
     <property name="nodejs_package_manager_path" value="npm" />
@@ -103,6 +96,22 @@
     <configuration />
   </component>
   <component name="TaskManager">
+    <task id="LOCAL-00001" summary="master initial">
+      <created>1687794311926</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1687794311926</updated>
+    </task>
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7de93c9c-8c4c-4613-8103-66c8b5ec52ae" name="Default Changelist" comment="" />
+      <created>1687794766493</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1687794766493</updated>
+      <workItem from="1687794773647" duration="256000" />
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -113,7 +122,9 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="COLUMN_ORDER" />
+            </State>
           </value>
         </entry>
       </map>
@@ -121,5 +132,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="master initial" />
+    <option name="LAST_COMMIT_MESSAGE" value="master initial" />
   </component>
 </project>
