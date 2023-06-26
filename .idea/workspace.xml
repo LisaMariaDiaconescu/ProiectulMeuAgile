@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="f7b99457-719f-446b-8652-259d199a9957" name="Default Changelist" comment="" />
-    <list id="3b9ebc74-dd21-4855-afd7-e0438c4ad3d9" name="No_commit" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    <list default="true" id="f7b99457-719f-446b-8652-259d199a9957" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/webapp" beforeDir="false" afterPath="$PROJECT_DIR$/webapp" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -34,7 +31,7 @@
       </map>
     </option>
     <option name="RECENT_COMMON_BRANCH" value="master" />
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/webapp" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="SYNC" />
   </component>
   <component name="MavenImportPreferences">
@@ -55,7 +52,7 @@
     <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/webapp/src/app/exemplu" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
     <property name="nodejs_interpreter_path" value="node" />
     <property name="nodejs_package_manager_path" value="npm" />
     <property name="project.structure.last.edited" value="Modules" />
@@ -134,7 +131,7 @@
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="f7b99457-719f-446b-8652-259d199a9957" name="Default Changelist" comment="" />
-      <changelist id="3b9ebc74-dd21-4855-afd7-e0438c4ad3d9" name="No_commit" comment="" />
+      <changelist id="" name="No_commit" comment="" />
       <created>1687697440265</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
@@ -147,7 +144,7 @@
       <workItem from="1687702849677" duration="9383000" />
       <workItem from="1687757042180" duration="4055000" />
       <workItem from="1687785006473" duration="127000" />
-      <workItem from="1687789671943" duration="1025000" />
+      <workItem from="1687789671943" duration="1552000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <created>1687757766706</created>
@@ -198,7 +195,14 @@
       <option name="project" value="LOCAL" />
       <updated>1687790591622</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="OM-PRAC-3-No comit, but commit">
+      <created>1687790723811</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1687790723811</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -232,6 +236,7 @@
     <MESSAGE value="OM-PRAC-al doilea hello" />
     <MESSAGE value="OM-PRAC-3-Remove second hello" />
     <MESSAGE value="OM-PRAC-3-Remove first hello" />
-    <option name="LAST_COMMIT_MESSAGE" value="OM-PRAC-3-Remove first hello" />
+    <MESSAGE value="OM-PRAC-3-No comit, but commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="OM-PRAC-3-No comit, but commit" />
   </component>
 </project>
