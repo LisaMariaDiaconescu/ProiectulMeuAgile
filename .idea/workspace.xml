@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="7de93c9c-8c4c-4613-8103-66c8b5ec52ae" name="Default Changelist" comment="master initial">
+    <list default="true" id="7de93c9c-8c4c-4613-8103-66c8b5ec52ae" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/webapp/src/app/exemplu/exemplu.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/webapp/src/app/exemplu/exemplu.component.html" afterDir="false" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -32,7 +31,7 @@
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
         <entry key="$PROJECT_DIR$" value="OM-PRAC-2-Test-2" />
-        <entry key="$PROJECT_DIR$/webapp" value="master" />
+        <entry key="$PROJECT_DIR$/webapp" value="OM-PRAC-4-Scoate-hello" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/webapp" />
@@ -109,9 +108,16 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1687794766493</updated>
-      <workItem from="1687794773647" duration="256000" />
+      <workItem from="1687794773647" duration="761000" />
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="OM-PRAC-4-Hello scos">
+      <created>1687795058802</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1687795058802</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -133,6 +139,7 @@
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <MESSAGE value="master initial" />
-    <option name="LAST_COMMIT_MESSAGE" value="master initial" />
+    <MESSAGE value="OM-PRAC-4-Hello scos" />
+    <option name="LAST_COMMIT_MESSAGE" value="OM-PRAC-4-Hello scos" />
   </component>
 </project>
